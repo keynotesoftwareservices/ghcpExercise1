@@ -74,6 +74,74 @@ section h3 {
   margin-bottom: 8px;
 }
 
+/* Participants section styles */
+.participants {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #eee;
+}
+
+.participants h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #1a237e;
+  font-weight: 600;
+}
+
+/* List styles */
+.participants-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Push the delete button to the far right */
+.participant-item .delete-btn {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.participant-item .delete-btn:hover {
+  background: rgba(198,40,40,0.08);
+}
+
+/* Avatar circle with initials */
+.participant-item .avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3949ab, #1a237e);
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+  flex: 0 0 28px;
+}
+
+/* Empty state */
+.no-participants {
+  font-style: italic;
+  color: #666;
+  margin: 4px 0;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
