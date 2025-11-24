@@ -90,8 +90,8 @@ section h3 {
 
 /* List styles */
 .participants-list {
-  list-style: disc;
-  padding-left: 22px;
+  list-style: none;
+  padding-left: 0;
   margin: 0;
 }
 
@@ -102,6 +102,22 @@ section h3 {
   padding: 6px 0;
   font-size: 14px;
   color: #333;
+}
+
+/* Push the delete button to the far right */
+.participant-item .delete-btn {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.participant-item .delete-btn:hover {
+  background: rgba(198,40,40,0.08);
 }
 
 /* Avatar circle with initials */
